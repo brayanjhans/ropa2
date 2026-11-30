@@ -1,0 +1,6 @@
+{
+  "name": "VESTRA — Outerwear Virtual Try-On",
+  "description": "Full-viewport virtual try-on menswear outerwear hero for VESTRA with animated garment swaps and interactive product rail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
